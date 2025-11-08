@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>exercise07</title>
+  </head>
+  <body>
+    <div
+      style="
+        border: 10px solid rgb(162, 203, 246);
+        padding: 10px;
+        margin: 10px;
+        width: 400px;
+      "
+    >
+      <h2
+        style="
+          margin-top: 0px;
+          padding: 0px 5px;
+          background-color: orange;
+          text-align: center;
+        "
+      >
+        Sở thích của bạn
+      </h2>
+      <form action="">
+        <div>
+          <label for="name" style="color: blue">Họ và tên</label>
+          <input type="text" id="name" name="name" />
+        </div>
+        <div style="margin-left: 24px; margin-top: 10px">
+          <label for="email" style="color: blue">Email</label>
+          <input type="email" id="email" name="email" />
+        </div>
+        <div style="margin-left: 10px; margin-top: 10px; display: flex">
+          <div style="color: blue; width: 60px">Sở thích</div>
+          <div style="flex: 1; width: 700px; color: orange">
+            <div>
+              <div style="display: inline-block; width: 90px">
+                <input
+                  type="checkbox"
+                  id="sports"
+                  name="hobby"
+                  value="sports"
+                />
+                <label for="sports">Thể thao</label>
+              </div>
+              <div style="display: inline-block; width: 110px">
+                <input type="checkbox" id="music" name="hobby" value="music" />
+                <label for="music">Âm nhạc</label>
+              </div>
+              <div style="display: inline-block; width: 90px">
+                <input
+                  type="checkbox"
+                  id="reading"
+                  name="hobby"
+                  value="reading"
+                />
+                <label for="reading">Đọc sách</label>
+              </div>
+            </div>
+            <div>
+              <div style="display: inline-block; width: 90px">
+                <input
+                  type="checkbox"
+                  id="web-surfing"
+                  name="hobby"
+                  value="web-surfing"
+                />
+                <label for="web-surfing">Lướt web</label>
+              </div>
+              <div style="display: inline-block; width: 110px">
+                <input type="checkbox" id="game" name="hobby" value="game" />
+                <label for="game">Chơi game</label>
+              </div>
+              <div style="display: inline-block; width: 90px">
+                <input type="checkbox" id="movie" name="hobby" value="movie" />
+                <label for="movie">Điện ảnh</label>
+              </div>
+            </div>
+            <input
+              type="checkbox"
+              id="traveling"
+              name="hobby"
+              value="traveling"
+            />
+            <label for="traveling">Du lịch</label>
+          </div>
+        </div>
+        <div style="margin-left: 70px; margin-top: 10px">
+          <button type="submit">Gửi thông tin</button>
+          <button type="reset">Nhập lại</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
